@@ -1012,5 +1012,8 @@ body:has(#view .sheet),body:has(#ask:not([hidden])),body:has(#mix:not([hidden]))
 #admin .dock .btn{width:min(100%,340px)}
 .reno{width:min(70%,260px)}
 </style>
-</body>
+<style id="sin-flotantes">
+#admin .dock{position:static;margin:20px auto 0;padding:18px 20px 4px;background:none}
+body:has(#admin:not([hidden])) main{padding-bottom:calc(72px + env(safe-area-inset-bottom,0px))}
+</style></body>
 </html>
